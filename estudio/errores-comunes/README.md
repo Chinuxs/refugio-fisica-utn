@@ -20,6 +20,14 @@ problemas y la preparación de evaluaciones.
 
 ## Trabajo y Energía
 
+- **Elegir por palabras aisladas:** «impulsada por un resorte» no obliga a
+  usar impulso; analizar incógnita, sistema e intervalo.
+- **Mezclar alturas de referencia:** si la posición inicial fija $h=0$,
+  la altura final debe medirse desde allí, no desde la base de la rampa.
+- **DCL de plano inclinado:** peso vertical, normal perpendicular al plano,
+  fuerza elástica según el resorte. Para un balance energético no siempre
+  hace falta descomponer el peso.
+
 - **Contar dos veces el peso o el resorte:** si se incluyeron como potencial,
   su trabajo no vuelve a sumarse en el mismo balance.
 - **Confundir trabajo, variación y disipación:** el trabajo del roce cinético
@@ -33,6 +41,16 @@ problemas y la preparación de evaluaciones.
 
 ## Movimiento Armónico Simple
 
+- **Mezclar frecuencia y frecuencia angular:** $f=1/T$ (Hz),
+  $\omega=2\pi f$ (rad/s); no introducir cuadrados en esa relación.
+- **Confundir rigidez y fuerza restauradora:** $k$ mide rigidez (N/m);
+  la fuerza neta del MAS apunta hacia el equilibrio, no necesariamente
+  contra la velocidad. En equilibrio $a=0$, aunque la rapidez sea máxima
+  en una oscilación no trivial.
+- **Buscar una fórmula que contenga el dato modificado:** primero identificar
+  las dependencias del período. Distinguir masa–resorte ideal de péndulo
+  simple y comparar configuraciones con subíndices.
+
 - **Elegir fase sólo con una posición:** comprobar también la velocidad y su signo.
 - **Usar deformación estática como amplitud:** fijar el equilibrio del
   sistema que realmente oscila, especialmente si acaba de recibir otra masa.
@@ -45,6 +63,18 @@ problemas y la preparación de evaluaciones.
 
 ## Impulso y cantidad de movimiento
 
+- **Confundir momento con energía:** $p_x=mv_x$ (kg·m/s);
+  $K=mv^2/2$ (J). Comprobar dimensiones antes de sustituir.
+- **Restar una velocidad negativa dos veces:** usar componentes con signo
+  en la suma de momentos y en restitución; las masas se suman.
+- **Suponer rebote en sentidos opuestos:** dos móviles pueden separarse
+  viajando en el mismo sentido; comprobar velocidad relativa final.
+- **Confundir energía cinética total con la del CM:** si el momento total
+  se conserva y la masa total es constante, se conservan la velocidad del CM
+  y su energía cinética traslacional, incluso si disminuye la energía
+  cinética total. En un choque horizontal, justificar el impulso externo
+  horizontal despreciable.
+
 - **Conservar momento sin sistema ni intervalo:** primero evaluar el impulso externo.
 - **Usar módulos en un choque con sentidos opuestos:** escribir velocidades
   algebraicas o componentes en una misma referencia.
@@ -56,6 +86,17 @@ problemas y la preparación de evaluaciones.
   conservar cifras intermedias y redondear al informar el resultado.
 
 [Condiciones de conservación y choques](../apuntes/impulso-cantidad-movimiento/conservacion-y-choques.md).
+
+## Estrategia transversal de examen
+
+- **Bloquear todo un ejercicio por un inciso:** resolver primero los incisos
+  independientes; marcar el pendiente y volver cuando haya tiempo.
+- **Confundir corrección guiada con dominio:** comprobar la transferencia
+  mediante una variante sin apuntes ni pistas.
+- **Redondear o perder unidades:** mantener precisión intermedia y sustituir
+  los resultados en las ecuaciones originales.
+
+[Protocolo de autonomía](../parciales/Segundo_Parcial/diagnostico-y-autonomia.md).
 
 ## Movimiento Circular
 

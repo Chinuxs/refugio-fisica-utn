@@ -4,6 +4,17 @@ Primero trabajar con el enunciado. Las pistas son opcionales y están en
 [otro archivo](pistas.md); los [controles revelan resultados](comprobaciones.md).
 Las guías por casos también contienen planteos y respuestas.
 
+## Práctica posterior a las evaluaciones
+
+Aplicar el [protocolo de autonomía](diagnostico-y-autonomia.md): primer intento
+completo sin asistencia, revisión del primer error causal, corrección y variante
+no vista. Registrar por separado A0 (sin ayuda), A1 (pista conceptual),
+A2 (pista de ecuación/álgebra) o A3 (desarrollo mostrado).
+
+Próximo intento sugerido: S7 completo si aún no fue trabajado, previa lectura
+del original; de lo contrario, seleccionar otro examen no visto. No consultar
+pistas ni comprobaciones antes del intento.
+
 ## Ruta de trabajo
 
 Orden sugerido a partir de la muestra, no predicción del próximo parcial.

@@ -12,6 +12,8 @@ Espacio para organizar el enunciado, la preparación y las resoluciones del
 
 ## Empezar a practicar
 
+- [Diagnóstico y protocolo de autonomía: revisión de noviembre de 2026](diagnostico-y-autonomia.md).
+
 - [Patrones observados y cruce con TP 6–8](patrones.md).
 - [Práctica priorizada sin respuestas](practica.md).
 - [Pistas opcionales y graduales](pistas.md).
