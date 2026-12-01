@@ -76,6 +76,17 @@ y [comprobaciones que revelan resultados](estudio/parciales/Segundo_Parcial/comp
 Las guías por casos de TyE, MAS e Impulso también contienen resultados;
 usarlas para contrastar después del planteo propio.
 
+### Preparación de examen: autonomía antes de ayuda
+
+En simulacros, distinguir dos modos: intento autónomo (enunciado original
+completo y figura, sin pistas ni fórmulas) y corrección guiada posterior.
+No encadenar preguntas que entreguen la estrategia antes del primer intento.
+Registrar si cada inciso fue autónomo o asistido; un resultado corregido no
+demuestra todavía transferencia a un problema nuevo. Reforzar recuperación
+activa de relaciones y unidades, selección por dependencias, justificación
+de condiciones y avance por incisos independientes. Ver el
+[diagnóstico y protocolo de práctica](estudio/parciales/Segundo_Parcial/diagnostico-y-autonomia.md).
+
 ## Base de conocimiento de consulta rápida
 
 El Refugio no busca parecer un libro. Cada concepto, herramienta matemática,
