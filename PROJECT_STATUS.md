@@ -199,6 +199,15 @@ ejemplos pertinentes; no se certifica todo su banco de ejercicios.
 
 ## Última actualización
 
+**30 de noviembre de 2026 — diagnóstico de preparación:** se registran
+aprendizajes de las reconstrucciones de dos evaluaciones, sin atribuir una
+calificación ni una causa oficial. Se distinguen aciertos autónomos de
+correcciones guiadas y se incorpora un protocolo de recuperación activa,
+simulacro, revisión y transferencia. Próximo paso: examen histórico no visto
+sin asistencia. Ver [diagnóstico y autonomía](estudio/parciales/Segundo_Parcial/diagnostico-y-autonomia.md).
+No se modifican frecuencias históricas ni se incorporan fotos personales.
+
+
 **16 de noviembre de 2026 — metodología visual TP 6–8:** auditados los
 recursos existentes; añadidos cuadros de MAS y cocientes, actualizado
 el esquema de equilibrio y agregadas curvas comparativas; reforzados
