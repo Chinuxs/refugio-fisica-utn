@@ -91,6 +91,10 @@ El cero de $U_g$ no significa ausencia de gravedad. Usar la misma referencia
 en estado inicial, intermedio y final. En una rampa recta con ángulo $\alpha$
 respecto de la horizontal y recorrido $d$, $|\Delta h|=d\sin\alpha$.
 El peso usa la diferencia de altura con signo; el roce usa el recorrido.
+La energía elástica usa la deformación respecto de la longitud natural,
+no necesariamente el recorrido ni la proyección horizontal del bloque.
+Si interviene una cuerda, obtener la relación geométrica antes de calcular:
+[restricciones cinemáticas de cuerdas, poleas y resortes](../dinamica/metodos/restricciones-cinematicas.md).
 
 ~~~text
           ● inicial
