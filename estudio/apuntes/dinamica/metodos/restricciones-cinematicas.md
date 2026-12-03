@@ -90,7 +90,7 @@ la cuerda. En el vínculo del dibujo, $x_f-x_i=d$, no $C$.
 | Cuerda simple por polea fija | Variaciones opuestas de las longitudes de los dos tramos; desplazamientos de extremos de igual módulo bajo la geometría descrita |
 | Polea móvil sostenida por dos tramos paralelos | Contar ambos tramos variables; por ejemplo $L=L_0-s+2y$ implica $\Delta s=2\Delta y$ |
 | Resorte conectado directamente, sin cuerda | Calcular el cambio de distancia entre sus extremos a partir de la geometría |
-| Cuerda extensible, floja o con vínculo que cambia | No imponer longitud constante de la cuerda ni copiar la relación anterior |
+| Cuerda extensible, floja o con vínculo que cambia | Revisar el modelo: si es floja, la longitud de los tramos tensos no fija el movimiento; si es extensible, la longitud puede variar |
 
 Si el vínculo permanece válido durante el movimiento, puede derivarse
 la ecuación de longitud respecto del tiempo para relacionar velocidades y
