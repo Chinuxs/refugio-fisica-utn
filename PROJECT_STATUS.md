@@ -199,6 +199,14 @@ ejemplos pertinentes; no se certifica todo su banco de ejercicios.
 
 ## Última actualización
 
+**3 de diciembre de 2026 — restricciones cinemáticas:** a partir de la duda
+surgida en TP 6.21 se documentó cómo deducir la relación de desplazamientos
+por longitud constante de una cuerda, distinguir recorrido, altura,
+proyección y deformación, y reconocer las diferencias con poleas móviles.
+Ver [ficha de restricciones cinemáticas](estudio/apuntes/dinamica/metodos/restricciones-cinematicas.md).
+No se incluye el resultado numérico del ejercicio en curso.
+
+
 **30 de noviembre de 2026 — diagnóstico de preparación:** se registran
 aprendizajes de las reconstrucciones de dos evaluaciones, sin atribuir una
 calificación ni una causa oficial. Se distinguen aciertos autónomos de
