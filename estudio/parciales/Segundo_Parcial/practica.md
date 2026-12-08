@@ -11,9 +11,33 @@ completo sin asistencia, revisión del primer error causal, corrección y varian
 no vista. Registrar por separado A0 (sin ayuda), A1 (pista conceptual),
 A2 (pista de ecuación/álgebra) o A3 (desarrollo mostrado).
 
-Próximo intento sugerido: S7 completo si aún no fue trabajado, previa lectura
-del original; de lo contrario, seleccionar otro examen no visto. No consultar
-pistas ni comprobaciones antes del intento.
+## Simulacro personalizado 1
+
+Corte de continuidad: 8 de diciembre de 2026. Basado en los [patrones
+de los docentes actuales](patrones.md), no en una predicción de preguntas.
+
+| TP / ejercicio | Estado | Nivel / próximo paso |
+| --- | --- | --- |
+| TP 6.21 (PDF p. 4, impresa 32) | Resuelto y revisado | A2. Rehacer una variante sin ayuda. |
+| TP 7.13 (PDF p. 3, impresa 37) | En curso, inciso a) | Asistencia conceptual y de ecuación (A2 hasta ahora). Falta calcular la frecuencia angular. |
+| TP 8.16 (PDF p. 4, impresa 44) | Sin comenzar | Intento A0. |
+
+En TP 6.21 el planteo inicial de trabajo neto era válido; se revisaron
+el reposo final, los signos, el trabajo nulo de la normal, la frontera
+del sistema, el balance final menos inicial, las referencias y la
+restricción cinemática de la cuerda. Se corrigió la cuenta y se justificó
+la diferencia entre trabajo neto y trabajo no conservativo.
+
+En TP 7.13 se recuperó la relación de rapidez máxima; se distinguió
+constante elástica de fuerza por unidades, se corrigió la raíz de la
+relación dinámica y se verificaron dimensionalmente las unidades de
+frecuencia angular. No se calculó todavía su valor numérico ni se
+resolvió ninguno de los tres incisos. Consultar la ficha de
+[selección de ecuaciones](../../apuntes/movimiento-armonico-simple/elegir-ecuaciones.md)
+sólo para repasar después del intento.
+
+Los históricos S1–S7 quedan como complemento. La ruta anterior se conserva
+como catálogo secundario, no como orden prioritario vigente.
 
 ## Ruta de trabajo
 
