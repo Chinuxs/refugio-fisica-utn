@@ -50,4 +50,4 @@ Registrar por inciso: fecha, fuente, tiempo, estado, ayuda utilizada, primer err
 
 ## Próxima sesión
 
-Propuesta: [S7 — E11, 30/11/2021](enunciados/2021-11-30-E11-rec2.pdf), si no fue resuelto previamente. Revisar el original completo y su figura al inicio; no mostrar el catálogo de soluciones ni pistas antes del intento. Sus tres problemas permiten practicar transferencia. Si ya se conoce, elegir otro original no visto del [catálogo](patrones.md). Después, reforzar la comparación de parámetros en MAS con variantes propias sin respuestas durante el intento. No asumir que el formato histórico predice el próximo examen.
+Continuar el [simulacro personalizado 1](practica.md#simulacro-personalizado-1) con TP 7.13, inciso a), y luego TP 8.16. La propuesta anterior de comenzar por S7 queda como complemento histórico: priorizar los TP vigentes y las evaluaciones de los docentes actuales según [patrones](patrones.md). Mantener separados el intento autónomo y la corrección.

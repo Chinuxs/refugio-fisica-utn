@@ -46,6 +46,15 @@ problemas y la preparación de evaluaciones.
 
 ## Movimiento Armónico Simple
 
+- **Confundir constante de fuerza con fuerza elástica:** N/m identifica rigidez
+  $k$; N identifica fuerza. No elegir por el nombre solamente.
+- **Olvidar la raíz cuadrada de la frecuencia angular:** $k/m$ tiene
+  dimensiones s⁻²; $\sqrt{k/m}$ tiene dimensiones s⁻¹ (rad/s).
+  El control dimensional detecta ese error sin memorizar toda la fórmula.
+- **Elegir ecuaciones por acumulación de fórmulas:** identificar incógnita,
+  datos y condiciones; no introducir fase o tiempo si no hacen falta.
+  [Selector de relaciones MAS](../apuntes/movimiento-armonico-simple/elegir-ecuaciones.md).
+
 - **Mezclar frecuencia y frecuencia angular:** $f=1/T$ (Hz),
   $\omega=2\pi f$ (rad/s); no introducir cuadrados en esa relación.
 - **Confundir rigidez y fuerza restauradora:** $k$ mide rigidez (N/m);
