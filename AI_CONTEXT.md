@@ -87,6 +87,17 @@ activa de relaciones y unidades, selección por dependencias, justificación
 de condiciones y avance por incisos independientes. Ver el
 [diagnóstico y protocolo de práctica](estudio/parciales/Segundo_Parcial/diagnostico-y-autonomia.md).
 
+### Selección de ejercicios para el segundo parcial
+
+Priorizar las evaluaciones de los docentes actuales y los ejercicios de
+los TP 6–8 vigentes que reproducen sus configuraciones, datos o incógnitas.
+Después, variantes no vistas y sólo como complemento parciales históricos
+de otros docentes. Distinguir coincidencia literal, variante y afinidad;
+no garantizar una repetición. Consultar [patrones actualizados](estudio/parciales/Segundo_Parcial/patrones.md)
+y [registro del simulacro](estudio/parciales/Segundo_Parcial/practica.md#simulacro-personalizado-1).
+En MAS, identificar la incógnita, las dependencias y las unidades antes
+de elegir una relación; no anticipar fórmulas en A0.
+
 ## Base de conocimiento de consulta rápida
 
 El Refugio no busca parecer un libro. Cada concepto, herramienta matemática,

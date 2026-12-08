@@ -199,6 +199,17 @@ ejemplos pertinentes; no se certifica todo su banco de ejercicios.
 
 ## Última actualización
 
+**8 de diciembre de 2026 — continuidad del segundo parcial:** prioridad
+a evaluaciones de docentes actuales y TP vigentes según coincidencias
+registradas; históricos como complemento. Simulacro personalizado 1:
+TP 6.21 revisado con A2; TP 7.13 en inciso a), frecuencia angular sin calcular;
+TP 8.16 pendiente. Se incorpora el
+[selector de ecuaciones MAS](estudio/apuntes/movimiento-armonico-simple/elegir-ecuaciones.md)
+y se actualizan [patrones](estudio/parciales/Segundo_Parcial/patrones.md),
+[práctica](estudio/parciales/Segundo_Parcial/practica.md) y errores frecuentes.
+No se publican soluciones pendientes ni fotos personales.
+
+
 **30 de noviembre de 2026 — diagnóstico de preparación:** se registran
 aprendizajes de las reconstrucciones de dos evaluaciones, sin atribuir una
 calificación ni una causa oficial. Se distinguen aciertos autónomos de

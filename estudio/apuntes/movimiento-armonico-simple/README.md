@@ -4,6 +4,7 @@
 Incluye resorte horizontal/vertical, péndulo, ecuaciones con unidades y
 comparación por cocientes.
 
+**Para elegir una ecuación según datos e incógnitas:** [selector de relaciones y análisis dimensional](elegir-ecuaciones.md).
 **Para fijar el estado inicial:** [fase, equilibrio y masa oscilante](fase-y-equilibrio.md).
 **Para repasar:** [teoría esencial](teoria-esencial.md).
 **Para comprobar después de tu intento:** [guía por casos](resolucion-por-casos.md),
