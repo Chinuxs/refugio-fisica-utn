@@ -10,6 +10,33 @@ por el estudiante el 5 de noviembre de 2026. Los exámenes históricos mezclan
 algunos contenidos de otros cortes del programa: no todo lo que aparece en
 ellos entra ahora.
 
+## Prioridad actual — docentes y TP de la cursada (diciembre de 2026)
+
+La prioridad se revisó tras dos evaluaciones de la cursada reconstruidas en
+sesiones de estudio y la lectura de los TP vigentes 6, 7 y 8 (PDF aportados
+por el estudiante). Se da más peso a exámenes de los docentes actuales que
+a S1–S7: según el estudiante, estos históricos pertenecen a otros docentes.
+Las coincidencias orientan la práctica; no garantizan repeticiones ni
+permiten calcular probabilidades. Los recuentos históricos no se modifican.
+
+| Familia | Evidencia / correspondencia | Prioridad de práctica |
+| --- | --- | --- |
+| Energía: plano, roce, resorte | Primer examen: variante de TP 6.19; segundo: resorte que impulsa pelota en rampa lisa. F1 coincide con 6.19. | TP 6.16, 19, 21; variantes de justificación de fuerzas, sistema, estados y referencia |
+| MAS: magnitudes en una posición | TP 7.14 coincide en datos e incógnitas con el inciso original sustituido del primer examen. | TP 7.12–14, 16 |
+| MAS: resorte vertical y parámetros | TP 7.15 reproduce el planteo de reemplazo, con elongación estática distinta; el segundo examen compara masa, amplitud, rigidez y gravedad. | TP 7.15, 19–21 (distinguir péndulo de resorte); comparaciones propias |
+| Choque frontal y CM | Segundo examen: restitución parcial, momentos, energías y CM antes/después; TP 8.16 coincide con F1, pero no literalmente con ese examen. | TP 8.14, 16–19; variantes con restitución intermedia |
+| Choque oblicuo y pérdida de energía | Primer examen: masas iguales, ángulos 30° y 45°; TP 8.27 tiene misma geometría y preguntas afines, pero otros datos y no explicita masas iguales. | TP 8.27–29, 31; declarar hipótesis y no copiar resultados |
+
+Seleccionar primero originales de evaluaciones propias, luego TP que
+reproduzcan sus familias de problemas, después variantes no vistas con
+justificaciones similares. Usar históricos de otros docentes como complemento.
+Distinguir coincidencia literal de variante y afinidad conceptual. No tratar
+la hoja F1 sin encabezado como evidencia certificada de autoría o fecha.
+
+Simulacro personalizado en curso: TP 6.21, TP 7.13 y TP 8.16. Ver
+[registro actual](practica.md#simulacro-personalizado-1).
+No abrir comprobaciones antes de resolver.
+
 ## Exámenes identificados
 
 Se cuentan **siete versiones PDF**, una vez cada una, sin sumar el RAR ni
