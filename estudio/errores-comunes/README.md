@@ -28,6 +28,11 @@ problemas y la preparación de evaluaciones.
   fuerza elástica según el resorte. Para un balance energético no siempre
   hace falta descomponer el peso.
 
+- **Confundir recorrido con deformación del resorte:** no proyectar el
+  movimiento del bloque sobre el eje del resorte si una cuerda y una polea
+  transmiten su movimiento. Primero deducir el vínculo por longitud de cuerda;
+  distinguir deformación final de su variación.
+  [Restricciones cinemáticas](../apuntes/dinamica/metodos/restricciones-cinematicas.md).
 - **Contar dos veces el peso o el resorte:** si se incluyeron como potencial,
   su trabajo no vuelve a sumarse en el mismo balance.
 - **Confundir trabajo, variación y disipación:** el trabajo del roce cinético
