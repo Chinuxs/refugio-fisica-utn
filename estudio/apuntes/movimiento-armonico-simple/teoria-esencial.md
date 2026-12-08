@@ -69,6 +69,8 @@ grande cerca de la frecuencia natural (resonancia).
 
 **Unidades:** $A,x,L$ en m; $T$ en s; $f$ en Hz; $\omega$ en rad/s; fases en rad.
 
+Antes de memorizar todas las relaciones, consultar el [selector de ecuaciones y control dimensional](elegir-ecuaciones.md).
+
 ## ⚠️ Error frecuente
 
 - En los extremos, $v=0$ pero $|a|$ es máximo; en el centro sucede lo contrario.
